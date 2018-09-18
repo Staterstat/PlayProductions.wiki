@@ -1,1 +1,1 @@
-Hi its Yaseen But my username is Staterstat. I created this repository so you can explain your ideas, problems and questions. We also release data about our new games\websites and new events. I hope you enjoy your time at the PlayProductions repository.
+Hi its Yaseen But my username is Staterstat. I created this repository so you can explain your ideas, problems and questions. We also release data about our new games, websites and events. I hope you enjoy your time at the PlayProductions repository.
